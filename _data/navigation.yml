@@ -1,0 +1,1111 @@
+- title: "Module 01: Transformer Architecture & Tokenization Foundations"
+  url: /01-transformer-architecture-tokenization/
+  sections:
+  - title: Transformer Core Mechanics
+    url: /01-transformer-architecture-tokenization/transformer-core-mechanics/
+    topics:
+    - title: "Embeddings: From Discrete to Continuous Space"
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/embeddings-discrete-to-continuous/
+    - title: The Attention Mechanism
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/attention-mechanism/
+    - title: Self Attention
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/self-attention/
+    - title: Multihead Attention
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/multihead-attention/
+    - title: Masked Multihead Attention
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/masked-multihead-attention/
+    - title: Positional Encoding
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/positional-encoding/
+    - title: Encoder–Decoder Transformers
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/encoder-decoder-transformers/
+    - title: "Encoder-Only Transformers"
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/encoder-only-transformers/
+    - title: "Decoder-Only Transformers"
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/decoder-only-transformers/
+    - title: "Cross-attention"
+      url: /01-transformer-architecture-tokenization/transformer-core-mechanics/cross-attention/
+  - title: Tokenization Strategies
+    url: /01-transformer-architecture-tokenization/tokenization-strategies/
+    topics:
+    - title: Taxonomy of Tokenization
+      url: /01-transformer-architecture-tokenization/tokenization-strategies/taxonomy-of-tokenization/
+      children:
+      - title: Word level
+        url: /01-transformer-architecture-tokenization/tokenization-strategies/taxonomy-of-tokenization/word-level/
+      - title: Subword
+        url: /01-transformer-architecture-tokenization/tokenization-strategies/taxonomy-of-tokenization/subword/
+      - title: Character level
+        url: /01-transformer-architecture-tokenization/tokenization-strategies/taxonomy-of-tokenization/character-level/
+      - title: Byte level
+        url: /01-transformer-architecture-tokenization/tokenization-strategies/taxonomy-of-tokenization/byte-level/
+    - title: Byte Pair Encoding (BPE)
+      url: /01-transformer-architecture-tokenization/tokenization-strategies/byte-pair-encoding/
+    - title: WordPiece
+      url: /01-transformer-architecture-tokenization/tokenization-strategies/wordpiece/
+    - title: SentencePiece
+      url: /01-transformer-architecture-tokenization/tokenization-strategies/sentencepiece/
+- title: "Module 02: Fine-Tuning Transformer Architectures in Practice"
+  url: /02-fine-tuning-transformer-architectures/
+  sections:
+  - title: Attention Implementation
+    url: /02-fine-tuning-transformer-architectures/attention-implementation/
+    topics:
+    - title: Coding Attention Mechanisms
+      url: /02-fine-tuning-transformer-architectures/attention-implementation/coding-attention-mechanisms/
+  - title: "Fine-Tuning Workflows"
+    url: /02-fine-tuning-transformer-architectures/fine-tuning-workflows/
+    topics:
+    - title: "Fine-tuning DistilBERT with Custom Data"
+      url: /02-fine-tuning-transformer-architectures/fine-tuning-workflows/fine-tuning-distilbert/
+    - title: "Fine-tuning DistilGPT with Custom Data"
+      url: /02-fine-tuning-transformer-architectures/fine-tuning-workflows/fine-tuning-distilgpt/
+    - title: "Fine-tuning T5 with Custom Data"
+      url: /02-fine-tuning-transformer-architectures/fine-tuning-workflows/fine-tuning-t5/
+- title: "Module 03: Inference Optimization, Attention Variants & Scaling Laws"
+  url: /03-inference-optimization-scaling-laws/
+  sections:
+  - title: "KV Cache & Memory Optimization"
+    url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/
+    topics:
+    - title: The Naive Decoding Problem
+      url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/naive-decoding-problem/
+    - title: KV Cache
+      url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/kv-cache/
+    - title: KV Cache Memory Math
+      url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/kv-cache-memory-math/
+    - title: Flash Attention
+      url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/flash-attention/
+    - title: "PyTorch SDPA - The Unified Attention API"
+      url: /03-inference-optimization-scaling-laws/kv-cache-memory-optimization/pytorch-sdpa/
+  - title: Attention Mechanism Variants
+    url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/
+    topics:
+    - title: "Multi-Head Attention (MHA)"
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/multi-head-attention/
+    - title: "Multi-Query Attention (MQA)"
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/multi-query-attention/
+    - title: "Grouped-Query Attention (GQA)"
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/grouped-query-attention/
+    - title: "Multi-Head Latent Attention (MLA)"
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/multi-head-latent-attention/
+    - title: PagedAttention
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/paged-attention/
+    - title: vLLM
+      url: /03-inference-optimization-scaling-laws/attention-mechanism-variants/vllm/
+  - title: Positional Encoding Schemes
+    url: /03-inference-optimization-scaling-laws/positional-encoding-schemes/
+    topics:
+    - title: RoPE
+      url: /03-inference-optimization-scaling-laws/positional-encoding-schemes/rope/
+  - title: Scaling Laws for LLMs
+    url: /03-inference-optimization-scaling-laws/scaling-laws-for-llms/
+    topics:
+    - title: Scaling Laws for Neural Language Models
+      url: /03-inference-optimization-scaling-laws/scaling-laws-for-llms/scaling-laws-neural-language-models/
+    - title: "Training Compute-Optimal Large Language Models"
+      url: /03-inference-optimization-scaling-laws/scaling-laws-for-llms/training-compute-optimal-llms/
+    - title: Chinchilla Scaling Laws
+      url: /03-inference-optimization-scaling-laws/scaling-laws-for-llms/chinchilla-scaling-laws/
+- title: "Module 04: LLM Fine-Tuning Lifecycle & Pre-Training Foundations"
+  url: /04-llm-lifecycle-pretraining/
+  sections:
+  - title: Modern LLM Development Lifecycle
+    url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/
+    topics:
+    - title: "Pre-training vs Post-training - the two-phase view"
+      url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/pre-training-vs-post-training/
+    - title: "What pre-training produces (base model)"
+      url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/what-pre-training-produces/
+    - title: Why base models are not useful out of the box
+      url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/why-base-models-not-useful/
+    - title: Training objectives recap
+      url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/training-objectives/
+      children:
+      - title: CLM
+        url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/training-objectives/clm/
+      - title: MLM
+        url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/training-objectives/mlm/
+      - title: "Prefix-LM"
+        url: /04-llm-lifecycle-pretraining/modern-llm-development-lifecycle/training-objectives/prefix-lm/
+  - title: "Pre-Training Deep Dive"
+    url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/
+    topics:
+    - title: Data curation and filtering at scale
+      url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/data-curation-filtering/
+    - title: "Continued Pre-Training (CPT) for domain adaptation"
+      url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/continued-pre-training/
+    - title: The compute budget problem (links back to Scaling Laws)
+      url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/compute-budget-problem/
+    - title: When CPT is needed vs jumping straight to SFT
+      url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/when-cpt-vs-sft/
+    - title: "Multi-Token Prediction (MTP)"
+      url: /04-llm-lifecycle-pretraining/pre-training-deep-dive/multi-token-prediction/
+- title: "Module 05: Data Preparation & Synthetic Dataset Generation for Fine-Tuning"
+  url: /05-data-preparation-synthetic-data/
+  sections:
+  - title: "Data Preparation for Fine-Tuning"
+    url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/
+    topics:
+    - title: Dataset formats
+      url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/dataset-formats/
+      children:
+      - title: Instruction pairs
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/dataset-formats/instruction-pairs/
+      - title: Chat format
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/dataset-formats/chat-format/
+    - title: Chat templates
+      url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/chat-templates/
+      children:
+      - title: ChatML
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/chat-templates/chatml/
+      - title: "LLaMA-3"
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/chat-templates/llama-3/
+      - title: Mistral
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/chat-templates/mistral/
+    - title: Loss Masking
+      url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/loss-masking/
+      children:
+      - title: Why Loss Masking Matters
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/loss-masking/why-it-matters/
+      - title: What Breaks Without Loss Masking
+        url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/loss-masking/what-breaks-without-it/
+    - title: Deduplication and filtering pipelines
+      url: /05-data-preparation-synthetic-data/data-preparation-for-fine-tuning/deduplication-filtering-pipelines/
+  - title: Synthetic Dataset Generation
+    url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/
+    topics:
+    - title: Why Data Is the Leverage Point
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/why-data-is-leverage/
+    - title: The Taxonomy of Synthetic Data
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/taxonomy-of-synthetic-data/
+    - title: "Self-Instruct"
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/self-instruct/
+    - title: "Alpaca: Scaling Self-Instruct"
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/alpaca-scaling-self-instruct/
+    - title: Preference Dataset Generation
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/preference-dataset-generation/
+    - title: "LLM-as-Judge"
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/llm-as-judge/
+    - title: "LLM-as-Judge Scoring"
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/llm-as-judge-scoring/
+    - title: distilabel
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/distilabel/
+    - title: DataDreamer
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/datadreamer/
+    - title: Argilla
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/argilla/
+    - title: Model Collapse
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/model-collapse/
+    - title: Data Poisoning
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/data-poisoning/
+    - title: Building a Domain SFT Dataset
+      url: /05-data-preparation-synthetic-data/synthetic-dataset-generation/building-domain-sft-dataset/
+- title: "Module 06: Supervised Fine-Tuning, Parameter-Efficient Methods & Preference Alignment"
+  url: /06-sft-peft-preference-alignment/
+  sections:
+  - title: "Parameter-Efficient Fine-Tuning (PEFT)"
+    url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/
+    topics:
+    - title: The intrinsic dimensionality insight
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/intrinsic-dimensionality-insight/
+    - title: LoRA
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora/
+      children:
+      - title: LoRA Math
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora/lora-math/
+      - title: LoRA Rank
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora/lora-rank/
+      - title: LoRA Alpha
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora/lora-alpha/
+      - title: LoRA Target Modules
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora/lora-target-modules/
+    - title: QLoRA
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/qlora/
+      children:
+      - title: "QLoRA 4-bit NF4"
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/qlora/qlora-4bit-nf4/
+      - title: QLoRA Double Quantization
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/qlora/qlora-double-quantization/
+      - title: QLoRA Paged Optimizers
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/qlora/qlora-paged-optimizers/
+    - title: DoRA
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/dora/
+      children:
+      - title: DoRA Magnitude + Direction
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/dora/dora-magnitude-direction/
+    - title: AdaLoRA
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/adalora/
+      children:
+      - title: AdaLoRA Adaptive Rank
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/adalora/adalora-adaptive-rank/
+    - title: LoRA+
+      url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora-plus/
+      children:
+      - title: LoRA+ Learning Rates
+        url: /06-sft-peft-preference-alignment/parameter-efficient-fine-tuning/lora-plus/lora-plus-learning-rates/
+  - title: "Supervised Fine-Tuning (SFT)"
+    url: /06-sft-peft-preference-alignment/supervised-fine-tuning/
+    topics:
+    - title: "SFT as Stage 1 of every post-training pipeline"
+      url: /06-sft-peft-preference-alignment/supervised-fine-tuning/sft-stage-1-post-training/
+    - title: Instruction tuning
+      url: /06-sft-peft-preference-alignment/supervised-fine-tuning/instruction-tuning/
+      children:
+      - title: FLAN
+        url: /06-sft-peft-preference-alignment/supervised-fine-tuning/instruction-tuning/flan/
+      - title: Alpaca
+        url: /06-sft-peft-preference-alignment/supervised-fine-tuning/instruction-tuning/alpaca/
+      - title: OpenHermes
+        url: /06-sft-peft-preference-alignment/supervised-fine-tuning/instruction-tuning/openhermes/
+    - title: "Chat / conversational fine-tuning"
+      url: /06-sft-peft-preference-alignment/supervised-fine-tuning/chat-conversational-fine-tuning/
+    - title: "Chain-of-Thought fine-tuning"
+      url: /06-sft-peft-preference-alignment/supervised-fine-tuning/chain-of-thought-fine-tuning/
+    - title: "Domain-specific fine-tuning best practices"
+      url: /06-sft-peft-preference-alignment/supervised-fine-tuning/domain-specific-fine-tuning/
+  - title: Preference Alignment
+    url: /06-sft-peft-preference-alignment/preference-alignment/
+    topics:
+    - title: Why SFT alone is not enough
+      url: /06-sft-peft-preference-alignment/preference-alignment/why-sft-alone-not-enough/
+    - title: RLHF with PPO
+      url: /06-sft-peft-preference-alignment/preference-alignment/rlhf-with-ppo/
+      children:
+      - title: PPO Reward Model
+        url: /06-sft-peft-preference-alignment/preference-alignment/rlhf-with-ppo/ppo-reward-model/
+      - title: PPO Critic
+        url: /06-sft-peft-preference-alignment/preference-alignment/rlhf-with-ppo/ppo-critic/
+      - title: PPO KL Penalty
+        url: /06-sft-peft-preference-alignment/preference-alignment/rlhf-with-ppo/ppo-kl-penalty/
+    - title: DPO
+      url: /06-sft-peft-preference-alignment/preference-alignment/dpo/
+      children:
+      - title: DPO Direct Optimization
+        url: /06-sft-peft-preference-alignment/preference-alignment/dpo/dpo-direct-optimization/
+      - title: DPO Without Reward Model
+        url: /06-sft-peft-preference-alignment/preference-alignment/dpo/dpo-no-reward-model/
+- title: "Module 07: Evaluation, Quantization, Deployment & Fine-Tuning Tooling"
+  url: /07-evaluation-quantization-deployment/
+  sections:
+  - title: Evaluation
+    url: /07-evaluation-quantization-deployment/evaluation/
+    topics:
+    - title: "Why evaluation is part of the fine-tuning workflow"
+      url: /07-evaluation-quantization-deployment/evaluation/why-evaluation-in-workflow/
+    - title: Benchmark Types
+      url: /07-evaluation-quantization-deployment/evaluation/benchmark-types/
+      children:
+      - title: Knowledge Benchmarks
+        url: /07-evaluation-quantization-deployment/evaluation/benchmark-types/benchmark-knowledge/
+      - title: Reasoning Benchmarks
+        url: /07-evaluation-quantization-deployment/evaluation/benchmark-types/benchmark-reasoning/
+      - title: "Instruction-Following Benchmarks"
+        url: /07-evaluation-quantization-deployment/evaluation/benchmark-types/benchmark-instruction-following/
+    - title: "LLM-as-judge"
+      url: /07-evaluation-quantization-deployment/evaluation/llm-as-judge-eval/
+      children:
+      - title: "MT-Bench"
+        url: /07-evaluation-quantization-deployment/evaluation/llm-as-judge-eval/mt-bench/
+      - title: Chatbot Arena
+        url: /07-evaluation-quantization-deployment/evaluation/llm-as-judge-eval/chatbot-arena/
+    - title: "Domain-specific evaluation design"
+      url: /07-evaluation-quantization-deployment/evaluation/domain-specific-evaluation/
+  - title: "Quantization & Deployment Prep"
+    url: /07-evaluation-quantization-deployment/quantization-deployment-prep/
+    topics:
+    - title: GPTQ
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/gptq/
+    - title: AWQ
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/awq/
+    - title: BNB NF4
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/bnb-nf4/
+    - title: FP8
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/fp8/
+    - title: Merging LoRA adapters before serving
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/merging-lora-adapters/
+    - title: Inference frameworks
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/inference-frameworks/
+      children:
+      - title: vLLM
+        url: /07-evaluation-quantization-deployment/quantization-deployment-prep/inference-frameworks/vllm-inference/
+      - title: SGLang
+        url: /07-evaluation-quantization-deployment/quantization-deployment-prep/inference-frameworks/sglang/
+    - title: Serving multiple LoRA adapters from one base model
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/serving-multiple-lora/
+    - title: GGUF format
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/gguf-format/
+    - title: llama.cpp
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/llama-cpp/
+    - title: "Speculative Decoding & Inference"
+      url: /07-evaluation-quantization-deployment/quantization-deployment-prep/speculative-decoding/
+  - title: "Tooling & Frameworks"
+    url: /07-evaluation-quantization-deployment/tooling-frameworks/
+    topics:
+    - title: HuggingFace TRL
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/huggingface-trl/
+      children:
+      - title: TRL SFT Trainer
+        url: /07-evaluation-quantization-deployment/tooling-frameworks/huggingface-trl/trl-sft/
+      - title: TRL DPO Trainer
+        url: /07-evaluation-quantization-deployment/tooling-frameworks/huggingface-trl/trl-dpo/
+      - title: TRL GRPO Trainer
+        url: /07-evaluation-quantization-deployment/tooling-frameworks/huggingface-trl/trl-grpo/
+      - title: TRL ORPO Trainer
+        url: /07-evaluation-quantization-deployment/tooling-frameworks/huggingface-trl/trl-orpo/
+    - title: Unsloth
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/unsloth/
+    - title: Axolotl
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/axolotl/
+    - title: "LLaMA-Factory"
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/llama-factory/
+    - title: Together AI
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/together-ai/
+    - title: AWS SageMaker
+      url: /07-evaluation-quantization-deployment/tooling-frameworks/aws-sagemaker/
+- title: "Module 08: Mixture of Experts (MoE) Architecture for Scaling LLMs"
+  url: /08-mixture-of-experts/
+  sections:
+  - title: Mixture of Experts
+    url: /08-mixture-of-experts/mixture-of-experts/
+    topics:
+    - title: The Dense Model Scaling Problem
+      url: /08-mixture-of-experts/mixture-of-experts/dense-model-scaling-problem/
+    - title: The MoE Idea
+      url: /08-mixture-of-experts/mixture-of-experts/moe-idea/
+    - title: Architecture Deep Dive
+      url: /08-mixture-of-experts/mixture-of-experts/moe-architecture-deep-dive/
+    - title: Load Balancing
+      url: /08-mixture-of-experts/mixture-of-experts/moe-load-balancing/
+    - title: Training MoE Models
+      url: /08-mixture-of-experts/mixture-of-experts/training-moe-models/
+    - title: Inference with MoE
+      url: /08-mixture-of-experts/mixture-of-experts/inference-with-moe/
+    - title: MoE Variants
+      url: /08-mixture-of-experts/mixture-of-experts/moe-variants/
+    - title: Production MoE Models
+      url: /08-mixture-of-experts/mixture-of-experts/production-moe-models/
+    - title: MoE vs Dense
+      url: /08-mixture-of-experts/mixture-of-experts/moe-vs-dense/
+      children:
+      - title: When to Use Each
+        url: /08-mixture-of-experts/mixture-of-experts/moe-vs-dense/when-to-use-each/
+- title: "Module 09: Reasoning Models, Chain-of-Thought & RL-Only Training"
+  url: /09-reasoning-models/
+  sections:
+  - title: Reasoning Models
+    url: /09-reasoning-models/reasoning-models/
+    topics:
+    - title: "What Is a Reasoning Model?"
+      url: /09-reasoning-models/reasoning-models/what-is-reasoning-model/
+    - title: "Chain-of-Thought"
+      url: /09-reasoning-models/reasoning-models/chain-of-thought/
+      children:
+      - title: The Foundation
+        url: /09-reasoning-models/reasoning-models/chain-of-thought/cot-foundation/
+    - title: The Training Recipe
+      url: /09-reasoning-models/reasoning-models/reasoning-training-recipe/
+    - title: "DeepSeek-R1-Zero"
+      url: /09-reasoning-models/reasoning-models/deepseek-r1-zero/
+      children:
+      - title: Skipping SFT Entirely
+        url: /09-reasoning-models/reasoning-models/deepseek-r1-zero/skipping-sft-entirely/
+    - title: Distillation
+      url: /09-reasoning-models/reasoning-models/reasoning-distillation/
+      children:
+      - title: Reasoning Without RL
+        url: /09-reasoning-models/reasoning-models/reasoning-distillation/reasoning-without-rl/
+- title: "Module 10: Small Language Models & Knowledge Distillation"
+  url: /10-small-language-models-distillation/
+  sections:
+  - title: Small Language Models
+    url: /10-small-language-models-distillation/small-language-models/
+    topics:
+    - title: "What Is a Small Language Model?"
+      url: /10-small-language-models-distillation/small-language-models/what-is-slm/
+    - title: Why SLMs Matter
+      url: /10-small-language-models-distillation/small-language-models/why-slms-matter/
+    - title: The SLM Design Philosophy
+      url: /10-small-language-models-distillation/small-language-models/slm-design-philosophy/
+    - title: Key Techniques for Building SLMs
+      url: /10-small-language-models-distillation/small-language-models/key-techniques-slms/
+      children:
+      - title: Knowledge Distillation
+        url: /10-small-language-models-distillation/small-language-models/key-techniques-slms/technique-knowledge-distillation/
+      - title: Pruning
+        url: /10-small-language-models-distillation/small-language-models/key-techniques-slms/technique-pruning/
+      - title: Quantization
+        url: /10-small-language-models-distillation/small-language-models/key-techniques-slms/technique-quantization/
+      - title: Liquid Foundation Models
+        url: /10-small-language-models-distillation/small-language-models/key-techniques-slms/liquid-foundation-models/
+    - title: Training SLMs from Scratch
+      url: /10-small-language-models-distillation/small-language-models/training-slms-from-scratch/
+    - title: "Fine-Tuning SLMs"
+      url: /10-small-language-models-distillation/small-language-models/fine-tuning-slms/
+    - title: Reasoning in SLMs
+      url: /10-small-language-models-distillation/small-language-models/reasoning-in-slms/
+    - title: SLM vs LLM
+      url: /10-small-language-models-distillation/small-language-models/slm-vs-llm/
+      children:
+      - title: Choosing the Right Scale
+        url: /10-small-language-models-distillation/small-language-models/slm-vs-llm/choosing-right-scale/
+  - title: Knowledge Distillation
+    url: /10-small-language-models-distillation/knowledge-distillation/
+    topics:
+    - title: "The Student-Teacher Paradigm"
+      url: /10-small-language-models-distillation/knowledge-distillation/student-teacher-paradigm/
+    - title: "The Core Problem - What Is Knowledge?"
+      url: /10-small-language-models-distillation/knowledge-distillation/what-is-knowledge/
+    - title: Hard Labels vs Soft Labels
+      url: /10-small-language-models-distillation/knowledge-distillation/hard-labels-vs-soft-labels/
+    - title: Temperature Scaling
+      url: /10-small-language-models-distillation/knowledge-distillation/temperature-scaling/
+    - title: The KL Divergence Loss
+      url: /10-small-language-models-distillation/knowledge-distillation/kl-divergence-loss/
+    - title: Attention Transfer
+      url: /10-small-language-models-distillation/knowledge-distillation/attention-transfer/
+    - title: Building a Distillation Pipeline
+      url: /10-small-language-models-distillation/knowledge-distillation/distillation-pipeline/
+      children:
+      - title: "Step 1: Teacher Data Generation"
+        url: /10-small-language-models-distillation/knowledge-distillation/distillation-pipeline/step-1-teacher-data/
+      - title: "Step 2: Student Architecture Design"
+        url: /10-small-language-models-distillation/knowledge-distillation/distillation-pipeline/step-2-student-architecture/
+      - title: "Step 3: Training the Student"
+        url: /10-small-language-models-distillation/knowledge-distillation/distillation-pipeline/step-3-training-student/
+- title: "Module 11: Vision Foundations: From CNNs to Vision Transformers"
+  url: /11-vision-foundations/
+  sections:
+  - title: From CNN to ViT Architecture
+    url: /11-vision-foundations/from-cnn-to-vit/
+    topics:
+    - title: From CNN to Vision Transformer
+      url: /11-vision-foundations/from-cnn-to-vit/cnn-to-vision-transformer/
+      children:
+      - title: The Conceptual Bridge
+        url: /11-vision-foundations/from-cnn-to-vit/cnn-to-vision-transformer/conceptual-bridge/
+    - title: ViT Architecture Deep Dive
+      url: /11-vision-foundations/from-cnn-to-vit/vit-architecture-deep-dive/
+    - title: Image as a Sequence of Patches
+      url: /11-vision-foundations/from-cnn-to-vit/image-as-sequence-of-patches/
+    - title: Patch Embedding
+      url: /11-vision-foundations/from-cnn-to-vit/patch-embedding/
+    - title: The CLS Token
+      url: /11-vision-foundations/from-cnn-to-vit/cls-token/
+    - title: Positional Encoding for 2D Inputs
+      url: /11-vision-foundations/from-cnn-to-vit/positional-encoding-2d/
+    - title: Transformer Encoder on Visual Tokens
+      url: /11-vision-foundations/from-cnn-to-vit/transformer-encoder-visual-tokens/
+  - title: "Attention Visualization & CNN vs ViT Tradeoffs"
+    url: /11-vision-foundations/attention-visualization-cnn-vit/
+    topics:
+    - title: Attention Maps
+      url: /11-vision-foundations/attention-visualization-cnn-vit/attention-maps/
+      children:
+      - title: What ViT Sees
+        url: /11-vision-foundations/attention-visualization-cnn-vit/attention-maps/what-vit-sees/
+    - title: CNN vs ViT
+      url: /11-vision-foundations/attention-visualization-cnn-vit/cnn-vs-vit/
+      children:
+      - title: Inductive Bias and the Core Tradeoff
+        url: /11-vision-foundations/attention-visualization-cnn-vit/cnn-vs-vit/inductive-bias-tradeoff/
+  - title: "Pre-Trained Vision Encoders"
+    url: /11-vision-foundations/pre-trained-vision-encoders/
+    topics:
+    - title: "Pre-Trained Vision Encoders"
+      url: /11-vision-foundations/pre-trained-vision-encoders/pre-trained-vision-encoders-overview/
+    - title: CLIP
+      url: /11-vision-foundations/pre-trained-vision-encoders/clip/
+      children:
+      - title: "Contrastive Language-Image Pre-training"
+        url: /11-vision-foundations/pre-trained-vision-encoders/clip/contrastive-language-image/
+    - title: SigLIP
+      url: /11-vision-foundations/pre-trained-vision-encoders/siglip/
+      children:
+      - title: Sigmoid Loss Variant
+        url: /11-vision-foundations/pre-trained-vision-encoders/siglip/sigmoid-loss-variant/
+    - title: DINO
+      url: /11-vision-foundations/pre-trained-vision-encoders/dino/
+    - title: DINOv2
+      url: /11-vision-foundations/pre-trained-vision-encoders/dinov2/
+      children:
+      - title: "Self-Supervised Vision"
+        url: /11-vision-foundations/pre-trained-vision-encoders/dinov2/self-supervised-vision/
+- title: "Module 12: Visual Language Models (VLMs): Connecting Vision and Text"
+  url: /12-visual-language-models/
+  sections:
+  - title: Visual Language Models
+    url: /12-visual-language-models/visual-language-models/
+    topics:
+    - title: "What Is a Visual Language Model?"
+      url: /12-visual-language-models/visual-language-models/what-is-vlm/
+    - title: The VLM Architecture
+      url: /12-visual-language-models/visual-language-models/vlm-architecture/
+    - title: The Visual Encoder
+      url: /12-visual-language-models/visual-language-models/visual-encoder/
+    - title: The Aligner / Projector
+      url: /12-visual-language-models/visual-language-models/aligner-projector/
+    - title: The Language Model Backbone
+      url: /12-visual-language-models/visual-language-models/language-model-backbone/
+    - title: How Vision and Language Are Connected
+      url: /12-visual-language-models/visual-language-models/vision-language-connection/
+- title: "Module 13: Speech-to-Text Models & Fine-Tuning Whisper"
+  url: /13-speech-to-text-whisper/
+  sections:
+  - title: "Speech AI & STT Foundations"
+    url: /13-speech-to-text-whisper/speech-ai-stt-foundations/
+    topics:
+    - title: Introduction to Speech AI
+      url: /13-speech-to-text-whisper/speech-ai-stt-foundations/introduction-speech-ai/
+    - title: "Speech-to-Text Foundations"
+      url: /13-speech-to-text-whisper/speech-ai-stt-foundations/stt-foundations/
+    - title: Whisper Architecture
+      url: /13-speech-to-text-whisper/speech-ai-stt-foundations/whisper-architecture/
+  - title: "Whisper API & STT Pipelines"
+    url: /13-speech-to-text-whisper/whisper-api-stt-pipelines/
+    topics:
+    - title: "Speech-to-Text with Whisper API"
+      url: /13-speech-to-text-whisper/whisper-api-stt-pipelines/whisper-api/
+    - title: Building STT Pipelines
+      url: /13-speech-to-text-whisper/whisper-api-stt-pipelines/building-stt-pipelines/
+  - title: "Fine-Tuning Whisper"
+    url: /13-speech-to-text-whisper/fine-tuning-whisper/
+    topics:
+    - title: "Dataset Preparation for Fine-Tuning"
+      url: /13-speech-to-text-whisper/fine-tuning-whisper/whisper-dataset-preparation/
+    - title: "Fine-Tuning Whisper on Custom Data"
+      url: /13-speech-to-text-whisper/fine-tuning-whisper/fine-tuning-whisper-custom-data/
+- title: "Module 14: Embedding Models: Taxonomy, Matryoshka & Fine-Tuning"
+  url: /14-embedding-models/
+  sections:
+  - title: "Embedding Taxonomy & Types"
+    url: /14-embedding-models/embedding-taxonomy-types/
+    topics:
+    - title: Advanced Embedding Taxonomy
+      url: /14-embedding-models/embedding-taxonomy-types/advanced-embedding-taxonomy/
+    - title: Dense Embeddings
+      url: /14-embedding-models/embedding-taxonomy-types/dense-embeddings/
+      children:
+      - title: The Baseline
+        url: /14-embedding-models/embedding-taxonomy-types/dense-embeddings/dense-baseline/
+    - title: Sparse Embeddings
+      url: /14-embedding-models/embedding-taxonomy-types/sparse-embeddings/
+      children:
+      - title: Lexical Signals Preserved
+        url: /14-embedding-models/embedding-taxonomy-types/sparse-embeddings/sparse-lexical-signals/
+    - title: Quantized Embeddings
+      url: /14-embedding-models/embedding-taxonomy-types/quantized-embeddings/
+      children:
+      - title: Float32 → Int8 / Uint8
+        url: /14-embedding-models/embedding-taxonomy-types/quantized-embeddings/float32-to-int8/
+    - title: Binary Embeddings
+      url: /14-embedding-models/embedding-taxonomy-types/binary-embeddings/
+      children:
+      - title: Maximum Compression
+        url: /14-embedding-models/embedding-taxonomy-types/binary-embeddings/maximum-compression/
+    - title: "Multi-Vector Embeddings"
+      url: /14-embedding-models/embedding-taxonomy-types/multi-vector-embeddings/
+      children:
+      - title: One Document, Many Vectors
+        url: /14-embedding-models/embedding-taxonomy-types/multi-vector-embeddings/one-document-many-vectors/
+  - title: Matryoshka Embeddings (MRL)
+    url: /14-embedding-models/matryoshka-embeddings/
+    topics:
+    - title: Matryoshka Embeddings
+      url: /14-embedding-models/matryoshka-embeddings/matryoshka-embeddings/
+      children:
+      - title: Flexible Dimensions at Query Time
+        url: /14-embedding-models/matryoshka-embeddings/matryoshka-embeddings/flexible-dimensions/
+    - title: How MRL Training Works
+      url: /14-embedding-models/matryoshka-embeddings/mrl-training/
+    - title: Using MRL Embeddings in Production
+      url: /14-embedding-models/matryoshka-embeddings/mrl-in-production/
+  - title: "Embedding Fine-Tuning"
+    url: /14-embedding-models/embedding-fine-tuning/
+    topics:
+    - title: "Embedding Fine-Tuning Strategies"
+      url: /14-embedding-models/embedding-fine-tuning/embedding-fine-tuning-strategies/
+    - title: "Embedding Fine-Tuning"
+      url: /14-embedding-models/embedding-fine-tuning/embedding-fine-tuning/
+- title: "Module 15: LangChain for RAG: Ecosystem, Patterns & Production"
+  url: /15-langchain-rag/
+  sections:
+  - title: "Architecture, Integrations & LCEL"
+    url: /15-langchain-rag/architecture-integrations-lcel/
+    topics:
+    - title: "Architecture & Ecosystem 2026"
+      url: /15-langchain-rag/architecture-integrations-lcel/architecture-ecosystem-2026/
+    - title: "LLM Integrations & Model Abstraction"
+      url: /15-langchain-rag/architecture-integrations-lcel/llm-integrations/
+    - title: LCEL Deep Dive
+      url: /15-langchain-rag/architecture-integrations-lcel/lcel-deep-dive/
+    - title: Integrations Ecosystem 2026
+      url: /15-langchain-rag/architecture-integrations-lcel/integrations-ecosystem-2026/
+  - title: "Prompting, Output Parsing & Tool Calling"
+    url: /15-langchain-rag/prompting-output-parsing-tool-calling/
+    topics:
+    - title: Prompt Engineering
+      url: /15-langchain-rag/prompting-output-parsing-tool-calling/prompt-engineering-langchain/
+    - title: "Structured Output & Output Parsers"
+      url: /15-langchain-rag/prompting-output-parsing-tool-calling/structured-output-parsers/
+    - title: "Tool Calling & Function Calling"
+      url: /15-langchain-rag/prompting-output-parsing-tool-calling/tool-calling-function-calling/
+  - title: "Memory, Retrieval & RAG"
+    url: /15-langchain-rag/memory-retrieval-rag/
+    topics:
+    - title: "Memory & Conversation History"
+      url: /15-langchain-rag/memory-retrieval-rag/memory-conversation-history/
+    - title: "Document Loaders & Text Splitters"
+      url: /15-langchain-rag/memory-retrieval-rag/document-loaders-text-splitters/
+    - title: "Embeddings & Vector Stores"
+      url: /15-langchain-rag/memory-retrieval-rag/embeddings-vector-stores/
+    - title: "Retrieval & Advanced RAG"
+      url: /15-langchain-rag/memory-retrieval-rag/retrieval-advanced-rag/
+    - title: "Agentic RAG & Advanced Pipelines"
+      url: /15-langchain-rag/memory-retrieval-rag/agentic-rag-pipelines/
+  - title: "Agents, Multimodal & Text-to-SQL"
+    url: /15-langchain-rag/agents-multimodal-text-to-sql/
+    topics:
+    - title: "Agents - Legacy & Modern"
+      url: /15-langchain-rag/agents-multimodal-text-to-sql/agents-legacy-modern/
+    - title: Multimodal
+      url: /15-langchain-rag/agents-multimodal-text-to-sql/multimodal-langchain/
+      children:
+      - title: Images
+        url: /15-langchain-rag/agents-multimodal-text-to-sql/multimodal-langchain/multimodal-images/
+      - title: Audio
+        url: /15-langchain-rag/agents-multimodal-text-to-sql/multimodal-langchain/multimodal-audio/
+      - title: Documents
+        url: /15-langchain-rag/agents-multimodal-text-to-sql/multimodal-langchain/multimodal-documents/
+    - title: "Text-to-SQL & Structured Data"
+      url: /15-langchain-rag/agents-multimodal-text-to-sql/text-to-sql/
+  - title: "Production, Observability & Security"
+    url: /15-langchain-rag/production-observability-security/
+    topics:
+    - title: Callbacks
+      url: /15-langchain-rag/production-observability-security/callbacks/
+    - title: "Tracing & LangSmith"
+      url: /15-langchain-rag/production-observability-security/tracing-langsmith/
+    - title: "Production Patterns & Best Practices"
+      url: /15-langchain-rag/production-observability-security/production-patterns/
+    - title: "Building & Deploying LangChain APIs"
+      url: /15-langchain-rag/production-observability-security/deploying-langchain-apis/
+    - title: "Security, Safety & Responsible AI"
+      url: /15-langchain-rag/production-observability-security/security-safety/
+    - title: "Evaluation, Testing & LangSmith Evals"
+      url: /15-langchain-rag/production-observability-security/evaluation-langsmith-evals/
+- title: "Module 16: Foundations of RAG: Vanilla, Embeddings, Chunking & Retrieval"
+  url: /16-foundations-of-rag/
+  sections:
+  - title: Foundations of RAG
+    url: /16-foundations-of-rag/foundations-of-rag/
+    topics:
+    - title: Vanilla RAG
+      url: /16-foundations-of-rag/foundations-of-rag/vanilla-rag/
+    - title: Embedding Models
+      url: /16-foundations-of-rag/foundations-of-rag/embedding-models-rag/
+    - title: Chunking Strategies
+      url: /16-foundations-of-rag/foundations-of-rag/chunking-strategies/
+    - title: BM25
+      url: /16-foundations-of-rag/foundations-of-rag/bm25/
+    - title: SPLADE
+      url: /16-foundations-of-rag/foundations-of-rag/splade/
+    - title: Multi Vector COLBERT
+      url: /16-foundations-of-rag/foundations-of-rag/multi-vector-colbert/
+- title: "Module 17: Advanced RAG: Query Transformations, Rerankers & Adaptive Retrieval"
+  url: /17-advanced-rag/
+  sections:
+  - title: Advanced RAG Systems
+    url: /17-advanced-rag/advanced-rag-systems/
+    topics:
+    - title: Hybrid RAG
+      url: /17-advanced-rag/advanced-rag-systems/hybrid-rag/
+    - title: Meta Hybrid RAG
+      url: /17-advanced-rag/advanced-rag-systems/meta-hybrid-rag/
+    - title: Query Transformations
+      url: /17-advanced-rag/advanced-rag-systems/query-transformations/
+    - title: RAG Evaluations
+      url: /17-advanced-rag/advanced-rag-systems/rag-evaluations/
+    - title: Rerankers
+      url: /17-advanced-rag/advanced-rag-systems/rerankers/
+    - title: Self RAG
+      url: /17-advanced-rag/advanced-rag-systems/self-rag/
+    - title: Corrective RAG
+      url: /17-advanced-rag/advanced-rag-systems/corrective-rag/
+    - title: Adaptive RAG
+      url: /17-advanced-rag/advanced-rag-systems/adaptive-rag/
+    - title: Contextual Retrieval
+      url: /17-advanced-rag/advanced-rag-systems/contextual-retrieval/
+    - title: Agentic RAG
+      url: /17-advanced-rag/advanced-rag-systems/agentic-rag/
+- title: "Module 18: Vector Quantization, Multimodal RAG & Emerging Patterns"
+  url: /18-vector-quantization-multimodal-rag/
+  sections:
+  - title: Vector Quantization for Scaling
+    url: /18-vector-quantization-multimodal-rag/vector-quantization-scaling/
+    topics:
+    - title: Scalar Quantization
+      url: /18-vector-quantization-multimodal-rag/vector-quantization-scaling/scalar-quantization/
+    - title: Binary Quantization
+      url: /18-vector-quantization-multimodal-rag/vector-quantization-scaling/binary-quantization/
+    - title: Product Quantization
+      url: /18-vector-quantization-multimodal-rag/vector-quantization-scaling/product-quantization/
+  - title: Multimodal RAG
+    url: /18-vector-quantization-multimodal-rag/multimodal-rag/
+    topics:
+    - title: ColPali Paradigm
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/colpali-paradigm/
+    - title: Single Stage Data Parsing
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/single-stage-data-parsing/
+    - title: Dual Stage Data Parsing
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/dual-stage-data-parsing/
+    - title: Layout Detection
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/layout-detection/
+    - title: OCR Paradigm
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/ocr-paradigm/
+    - title: Structure Layout Chunking
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/structure-layout-chunking/
+    - title: VL Embeddings
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/vl-embeddings/
+    - title: VL Rerankers
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/vl-rerankers/
+    - title: Multimodal LLMs
+      url: /18-vector-quantization-multimodal-rag/multimodal-rag/multimodal-llms/
+  - title: Graph RAG
+    url: /18-vector-quantization-multimodal-rag/graph-rag/
+    topics:
+    - title: Building Graph RAG with graph databases like Neo4j
+      url: /18-vector-quantization-multimodal-rag/graph-rag/graph-rag-neo4j/
+  - title: Vectorless RAG
+    url: /18-vector-quantization-multimodal-rag/vectorless-rag/
+    topics:
+    - title: PageIndex
+      url: /18-vector-quantization-multimodal-rag/vectorless-rag/pageindex/
+  - title: Caching in RAG
+    url: /18-vector-quantization-multimodal-rag/caching-in-rag/
+    topics:
+    - title: Caching
+      url: /18-vector-quantization-multimodal-rag/caching-in-rag/caching/
+    - title: Semantic Caching
+      url: /18-vector-quantization-multimodal-rag/caching-in-rag/semantic-caching/
+  - title: Securing RAG
+    url: /18-vector-quantization-multimodal-rag/securing-rag/
+    topics:
+    - title: PII Masking
+      url: /18-vector-quantization-multimodal-rag/securing-rag/pii-masking/
+    - title: Guardrails
+      url: /18-vector-quantization-multimodal-rag/securing-rag/guardrails/
+    - title: Input Guardrails
+      url: /18-vector-quantization-multimodal-rag/securing-rag/input-guardrails/
+    - title: Output Guardrails
+      url: /18-vector-quantization-multimodal-rag/securing-rag/output-guardrails/
+    - title: Prompt Injection Defense
+      url: /18-vector-quantization-multimodal-rag/securing-rag/prompt-injection-defense/
+- title: "Module 19: Agent Foundations: Structured Outputs, Function Calling & MCP"
+  url: /19-agent-foundations/
+  sections:
+  - title: "Pydantic - Data Validation & Structured Outputs"
+    url: /19-agent-foundations/pydantic-structured-outputs/
+    topics:
+    - title: Pydantic Installation
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-installation/
+    - title: Pydantic Models
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-models/
+    - title: Pydantic Fields
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-fields/
+    - title: Pydantic Validators
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-validators/
+    - title: Pydantic JSON Parsing
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-json-parsing/
+    - title: Pydantic Type Coercion
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-type-coercion/
+    - title: Pydantic Dataclasses
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-dataclasses/
+    - title: Pydantic Nested Models
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-nested-models/
+    - title: Pydantic Validation Decorators
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-validation-decorators/
+    - title: Pydantic Custom Validators
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-custom-validators/
+    - title: Pydantic Settings Management
+      url: /19-agent-foundations/pydantic-structured-outputs/pydantic-settings/
+  - title: Function Calling Fundamentals
+    url: /19-agent-foundations/function-calling-fundamentals/
+    topics:
+    - title: Why Function Calling Exists
+      url: /19-agent-foundations/function-calling-fundamentals/why-function-calling/
+    - title: Function Schema Design
+      url: /19-agent-foundations/function-calling-fundamentals/function-schema-design/
+    - title: "The Function Calling Request-Response Lifecycle"
+      url: /19-agent-foundations/function-calling-fundamentals/function-calling-lifecycle/
+  - title: "Parallel Calls, Constrained Choice & Structured Output"
+    url: /19-agent-foundations/parallel-calls-structured-output/
+    topics:
+    - title: Parallel Function Calling
+      url: /19-agent-foundations/parallel-calls-structured-output/parallel-function-calling/
+    - title: Forced and Constrained Tool Choice
+      url: /19-agent-foundations/parallel-calls-structured-output/forced-constrained-tool-choice/
+    - title: Structured Output vs Function Calling
+      url: /19-agent-foundations/parallel-calls-structured-output/structured-output-vs-function-calling/
+  - title: "Tool Executor Loop & Cross-Provider Support"
+    url: /19-agent-foundations/tool-executor-cross-provider/
+    topics:
+    - title: Building a Tool Executor Loop from Scratch
+      url: /19-agent-foundations/tool-executor-cross-provider/tool-executor-loop/
+    - title: Function Calling Across Providers
+      url: /19-agent-foundations/tool-executor-cross-provider/function-calling-providers/
+    - title: The Universal Contract
+      url: /19-agent-foundations/tool-executor-cross-provider/universal-contract/
+  - title: MCP (Model Context Protocol)
+    url: /19-agent-foundations/mcp/
+    topics:
+    - title: Why MCP Exists
+      url: /19-agent-foundations/mcp/why-mcp-exists/
+    - title: MCP Architecture
+      url: /19-agent-foundations/mcp/mcp-architecture/
+    - title: MCP Primitives
+      url: /19-agent-foundations/mcp/mcp-primitives/
+    - title: MCP Transport Layer
+      url: /19-agent-foundations/mcp/mcp-transport/
+    - title: Building an MCP Server from Scratch
+      url: /19-agent-foundations/mcp/building-mcp-server/
+    - title: Building an MCP Client and Connecting to Servers
+      url: /19-agent-foundations/mcp/building-mcp-client/
+    - title: MCP Security
+      url: /19-agent-foundations/mcp/mcp-security/
+    - title: MCP in Production
+      url: /19-agent-foundations/mcp/mcp-in-production/
+- title: "Module 20: LangGraph: Stateful, Multi-Agent & Human-in-the-Loop Workflows"
+  url: /20-langgraph/
+  sections:
+  - title: LangGraph
+    url: /20-langgraph/langgraph/
+    topics:
+    - title: "LangGraph Foundations & Setup"
+      url: /20-langgraph/langgraph/langgraph-foundations/
+    - title: Core Graph Concepts
+      url: /20-langgraph/langgraph/core-graph-concepts/
+    - title: State Management
+      url: /20-langgraph/langgraph/state-management/
+    - title: Nodes
+      url: /20-langgraph/langgraph/nodes/
+    - title: "Edges & Routing"
+      url: /20-langgraph/langgraph/edges-routing/
+    - title: "Tool-Calling & ReACT"
+      url: /20-langgraph/langgraph/tool-calling-react/
+    - title: "Human-in-the-Loop"
+      url: /20-langgraph/langgraph/human-in-the-loop/
+    - title: "Memory & Persistence"
+      url: /20-langgraph/langgraph/memory-persistence/
+    - title: "Multi-Agent Systems"
+      url: /20-langgraph/langgraph/multi-agent-systems/
+    - title: "Streaming & Observability"
+      url: /20-langgraph/langgraph/streaming-observability/
+    - title: LangGraph Platform
+      url: /20-langgraph/langgraph/langgraph-platform/
+- title: "Module 21: Production Agents: Observability, A2A Protocol & Amazon Bedrock AgentCore"
+  url: /21-production-agents/
+  sections:
+  - title: Agent Observability Tools
+    url: /21-production-agents/agent-observability-tools/
+    topics:
+    - title: LangSmith
+      url: /21-production-agents/agent-observability-tools/langsmith/
+    - title: Logfire
+      url: /21-production-agents/agent-observability-tools/logfire/
+  - title: "A2A (Agent-to-Agent) Protocol"
+    url: /21-production-agents/a2a-protocol/
+    topics:
+    - title: Why A2A Exists
+      url: /21-production-agents/a2a-protocol/why-a2a-exists/
+    - title: A2A Architecture
+      url: /21-production-agents/a2a-protocol/a2a-architecture/
+    - title: Agent Cards
+      url: /21-production-agents/a2a-protocol/agent-cards/
+    - title: A2A Task Model
+      url: /21-production-agents/a2a-protocol/a2a-task-model/
+    - title: A2A Transport
+      url: /21-production-agents/a2a-protocol/a2a-transport/
+    - title: "Building an A2A-Compliant Agent Server"
+      url: /21-production-agents/a2a-protocol/building-a2a-server/
+    - title: Building an A2A Client
+      url: /21-production-agents/a2a-protocol/building-a2a-client/
+    - title: A2A vs MCP
+      url: /21-production-agents/a2a-protocol/a2a-vs-mcp/
+  - title: "AgentCore Overview & Runtime"
+    url: /21-production-agents/agentcore-overview-runtime/
+    topics:
+    - title: Introduction to Amazon Bedrock AgentCore
+      url: /21-production-agents/agentcore-overview-runtime/intro-agentcore/
+    - title: Agentic AI Stack
+      url: /21-production-agents/agentcore-overview-runtime/agentic-ai-stack/
+    - title: AgentCore Runtime
+      url: /21-production-agents/agentcore-overview-runtime/agentcore-runtime/
+  - title: "Building & Integrating Agents"
+    url: /21-production-agents/building-integrating-agents/
+    topics:
+    - title: Building Your First Agent with Strands Agents Framework
+      url: /21-production-agents/building-integrating-agents/strands-agents-framework/
+    - title: Integrating LangGraph with AgentCore
+      url: /21-production-agents/building-integrating-agents/langgraph-agentcore/
+  - title: "Memory, Gateway & Identity"
+    url: /21-production-agents/memory-gateway-identity/
+    topics:
+    - title: AgentCore Memory
+      url: /21-production-agents/memory-gateway-identity/agentcore-memory/
+    - title: AgentCore Gateway
+      url: /21-production-agents/memory-gateway-identity/agentcore-gateway/
+    - title: AgentCore Identity
+      url: /21-production-agents/memory-gateway-identity/agentcore-identity/
+  - title: "Browser, Code Execution & Deployment"
+    url: /21-production-agents/browser-code-execution-deployment/
+    topics:
+    - title: AgentCore Browser
+      url: /21-production-agents/browser-code-execution-deployment/agentcore-browser/
+    - title: Code Interpreter
+      url: /21-production-agents/browser-code-execution-deployment/code-interpreter/
+    - title: Web Automation
+      url: /21-production-agents/browser-code-execution-deployment/web-automation/
+    - title: Secure Code Execution
+      url: /21-production-agents/browser-code-execution-deployment/secure-code-execution/
+    - title: Deploying Agents to Production
+      url: /21-production-agents/browser-code-execution-deployment/deploying-agents-production/
+  - title: "Multi-Agent, Observability & Guardrails"
+    url: /21-production-agents/multi-agent-observability-guardrails/
+    topics:
+    - title: "Multi-Agent Orchestration"
+      url: /21-production-agents/multi-agent-observability-guardrails/multi-agent-orchestration/
+    - title: "Agent-to-Agent (A2A) Protocol"
+      url: /21-production-agents/multi-agent-observability-guardrails/agentcore-a2a/
+    - title: AgentCore Observability
+      url: /21-production-agents/multi-agent-observability-guardrails/agentcore-observability/
+    - title: "AgentCore Policy & Guardrails"
+      url: /21-production-agents/multi-agent-observability-guardrails/agentcore-policy-guardrails/
+- title: "Module 22: Prompt Engineering: Structure, Techniques & Refinement"
+  url: /22-prompt-engineering/
+  sections:
+  - title: "Prompt Anatomy & Basic Techniques"
+    url: /22-prompt-engineering/prompt-anatomy-basic-techniques/
+    topics:
+    - title: Anatomy of a Prompt
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/anatomy-of-prompt/
+    - title: "Zero-Shot Prompting"
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/zero-shot-prompting/
+    - title: "One-Shot Prompting"
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/one-shot-prompting/
+    - title: "Few-Shot Prompting"
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/few-shot-prompting/
+    - title: System Prompt Design
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/system-prompt-design/
+    - title: Role Assignment
+      url: /22-prompt-engineering/prompt-anatomy-basic-techniques/role-assignment/
+  - title: "Advanced Reasoning & Structured Output"
+    url: /22-prompt-engineering/advanced-reasoning-structured-output/
+    topics:
+    - title: "Chain-of-Thought Prompting"
+      url: /22-prompt-engineering/advanced-reasoning-structured-output/chain-of-thought-prompting/
+    - title: "Step-Back Prompting"
+      url: /22-prompt-engineering/advanced-reasoning-structured-output/step-back-prompting/
+    - title: Output Formatting
+      url: /22-prompt-engineering/advanced-reasoning-structured-output/output-formatting/
+    - title: Structured Generation
+      url: /22-prompt-engineering/advanced-reasoning-structured-output/structured-generation/
+  - title: "Prompt Testing, Chaining & Self-Refinement"
+    url: /22-prompt-engineering/prompt-testing-chaining-refinement/
+    topics:
+    - title: Prompt Sensitivity
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/prompt-sensitivity/
+    - title: Fragility
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/fragility/
+    - title: Robustness Testing
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/robustness-testing/
+    - title: Prompt Chaining
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/prompt-chaining/
+    - title: Decomposition Strategies
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/decomposition-strategies/
+    - title: "Meta-Prompting"
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/meta-prompting/
+    - title: "Self-Refinement Loops"
+      url: /22-prompt-engineering/prompt-testing-chaining-refinement/self-refinement-loops/
+- title: "Module 23: Context Engineering: Memory, Pruning & Retrieval-Augmented Context"
+  url: /23-context-engineering/
+  sections:
+  - title: "Context Window Anatomy & RAG as Context Construction"
+    url: /23-context-engineering/context-window-rag/
+    topics:
+    - title: Anatomy of a Context Window
+      url: /23-context-engineering/context-window-rag/anatomy-context-window/
+    - title: "Retrieval-Augmented Generation as Context Construction"
+      url: /23-context-engineering/context-window-rag/rag-as-context-construction/
+    - title: Chunking Strategies
+      url: /23-context-engineering/context-window-rag/chunking-strategies-context/
+    - title: Impact on Context Quality
+      url: /23-context-engineering/context-window-rag/impact-on-context-quality/
+  - title: "Memory Architectures & Structured Context"
+    url: /23-context-engineering/memory-architectures-structured-context/
+    topics:
+    - title: Memory Architectures
+      url: /23-context-engineering/memory-architectures-structured-context/memory-architectures/
+    - title: Tool Results as Context
+      url: /23-context-engineering/memory-architectures-structured-context/tool-results-as-context/
+    - title: Structured Data as Context
+      url: /23-context-engineering/memory-architectures-structured-context/structured-data-as-context/
+  - title: "Context Compression, Pruning & Multi-Turn State"
+    url: /23-context-engineering/context-compression-pruning/
+    topics:
+    - title: Context Compression
+      url: /23-context-engineering/context-compression-pruning/context-compression/
+    - title: Context Pruning
+      url: /23-context-engineering/context-compression-pruning/context-pruning/
+    - title: "Multi-Turn Conversation State"
+      url: /23-context-engineering/context-compression-pruning/multi-turn-conversation-state/
+    - title: Context Accumulation
+      url: /23-context-engineering/context-compression-pruning/context-accumulation/
+- title: "Module 24: Harness Engineering: Evaluation, Benchmarking & Agent CI/CD"
+  url: /24-harness-engineering/
+  sections:
+  - title: "Evaluation Fundamentals & LLM Benchmarking"
+    url: /24-harness-engineering/evaluation-fundamentals-benchmarking/
+    topics:
+    - title: Evaluation Harness Fundamentals
+      url: /24-harness-engineering/evaluation-fundamentals-benchmarking/evaluation-harness-fundamentals/
+    - title: "Why ad-hoc testing fails"
+      url: /24-harness-engineering/evaluation-fundamentals-benchmarking/why-adhoc-testing-fails/
+    - title: "lm-evaluation-harness"
+      url: /24-harness-engineering/evaluation-fundamentals-benchmarking/lm-evaluation-harness/
+  - title: "Agent-Native Evaluation & LLM-as-Judge"
+    url: /24-harness-engineering/agent-native-evaluation/
+    topics:
+    - title: Inspect AI
+      url: /24-harness-engineering/agent-native-evaluation/inspect-ai/
+    - title: "LLM-as-Judge Pipelines"
+      url: /24-harness-engineering/agent-native-evaluation/llm-as-judge-pipelines/
+  - title: "Execution Sandboxes, State Management & Agent Harness Patterns"
+    url: /24-harness-engineering/execution-sandboxes-state-management/
+    topics:
+    - title: Tool Execution Sandboxes
+      url: /24-harness-engineering/execution-sandboxes-state-management/tool-execution-sandboxes/
+    - title: Secure Code Execution
+      url: /24-harness-engineering/execution-sandboxes-state-management/secure-code-execution-harness/
+    - title: Agent State Management
+      url: /24-harness-engineering/execution-sandboxes-state-management/agent-state-management/
+    - title: Checkpointing
+      url: /24-harness-engineering/execution-sandboxes-state-management/checkpointing/
+    - title: LangGraph Persistence
+      url: /24-harness-engineering/execution-sandboxes-state-management/langgraph-persistence/
+    - title: Interrupts
+      url: /24-harness-engineering/execution-sandboxes-state-management/interrupts/
+    - title: ReAct Loop Harness Patterns
+      url: /24-harness-engineering/execution-sandboxes-state-management/react-loop-harness/
+    - title: "Multi-Agent Execution Harnesses"
+      url: /24-harness-engineering/execution-sandboxes-state-management/multi-agent-execution-harnesses/
+  - title: "Prompt Regression, Trace-Based Testing & Agent CI/CD"
+    url: /24-harness-engineering/prompt-regression-agent-cicd/
+    topics:
+    - title: Prompt Regression
+      url: /24-harness-engineering/prompt-regression-agent-cicd/prompt-regression/
+    - title: Snapshot Testing
+      url: /24-harness-engineering/prompt-regression-agent-cicd/snapshot-testing/
+    - title: "Trace-Based Testing"
+      url: /24-harness-engineering/prompt-regression-agent-cicd/trace-based-testing/
+    - title: Agent CI/CD Pipelines
+      url: /24-harness-engineering/prompt-regression-agent-cicd/agent-cicd-pipelines/
