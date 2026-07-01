@@ -1,6 +1,6 @@
 # AI Engineering Knowledge Base
 
-A modular, scalable documentation structure for AI engineering - 24 modules from transformer foundations to harness engineering.
+Structured notes for AI engineering — **24 modules**, **68 sections**, **399 topics** (492 pages total). Covers transformers through production agents, RAG, and harness engineering.
 
 ## View as a website
 
@@ -8,29 +8,39 @@ A modular, scalable documentation structure for AI engineering - 24 modules from
 
 ```bash
 bundle install
-python3 scripts/generate-nav.py
+python3 scripts/generate-nav.py   # sync sidebar from structure.py
 bundle exec jekyll serve
 ```
 
 Open [http://localhost:4000](http://localhost:4000)
 
-Each critical topic page includes **Overview**, **Key Concepts**, **Code Example** (where applicable), and **Interview Questions** with spoken-style Q&A answers.
+Topic pages include **Overview** and **Key Concepts** throughout. Critical topics also add **Code Example** and **Interview Questions** (spoken-style Q&A).
 
-**Regenerate structure** (after editing `scripts/structure.py`):
+## Deploy to GitHub Pages
+
+1. Push this repo to GitHub.
+2. **Settings → Pages → Build and deployment → Source:** GitHub Actions.
+3. Set `url` and `baseurl` in `_config.yml`:
+   - User/org site (`username.github.io`): `url: "https://username.github.io"`, `baseurl: ""`
+   - Project site (`username.github.io/repo-name`): `url: "https://username.github.io"`, `baseurl: "/repo-name"`
+
+CI (`.github/workflows/pages.yml`) runs `prepare-pages.py`, `generate-nav.py`, and `jekyll build` on push to `main` or `master`.
+
+## Maintainer scripts
+
+Run from the repo root after editing `scripts/structure.py`:
 
 ```bash
-python3 scripts/scaffold-modules.py          # safe: only creates missing pages
-python3 scripts/scaffold-modules.py --force  # destructive: overwrites all content
-python3 scripts/fix-titles.py              # sync titles from structure.py
-python3 scripts/generate-nav.py
+python3 scripts/scaffold-modules.py          # create missing pages only (safe)
+python3 scripts/scaffold-modules.py --force  # overwrite all pages (destructive)
+python3 scripts/fix-titles.py                # sync titles from structure.py
+python3 scripts/generate-nav.py              # regenerate _data/navigation.yml
 python3 scripts/add-code-snippets.py         # add code examples to critical pages
 ```
 
-**GitHub Pages:** Push to GitHub, enable Pages (source: GitHub Actions).
+`_data/navigation.yml` is committed for local preview but regenerated in CI — always run `generate-nav.py` after structure changes.
 
-## Structure
-
-24 modules, each with sections and topics:
+## Modules
 
 | Module | Title |
 |--------|-------|
