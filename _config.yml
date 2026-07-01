@@ -1,7 +1,7 @@
 title: AI Engineering Knowledge Base
 description: A modular knowledge base for AI engineering - from foundations to production.
-baseurl: ""
-url: ""
+baseurl: "/ai-track"
+url: "https://boratsbias.github.io"
 
 markdown: kramdown
 kramdown:
